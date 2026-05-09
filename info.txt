@@ -1,0 +1,7 @@
+Terminal-1:
+>>> cd src
+>>>npm run dev
+
+Terminal-2:
+>>>cd src/server
+>>>npm start
